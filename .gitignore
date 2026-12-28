@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+citation_url_cache.json
+report.json
+report.md
+.DS_Store
