@@ -1,0 +1,1218 @@
+[
+  {
+    "name": "FastUp",
+    "patterns": [
+      "\\bfastup(?:\\.by)?\\b",
+      "фастап"
+    ],
+    "domains": [
+      "fastup.by"
+    ]
+  },
+  {
+    "name": "GUSAROV",
+    "patterns": [
+      "\\bgusarov\\b",
+      "гусаров(?:\\s+групп)?"
+    ],
+    "domains": [
+      "gusarov-group.by",
+      "gusarov.by"
+    ]
+  },
+  {
+    "name": "Alekzo",
+    "patterns": [
+      "\\balekzo\\b",
+      "алекзо"
+    ],
+    "domains": [
+      "alekzo.by",
+      "alekzo.com"
+    ]
+  },
+  {
+    "name": "Qmedia",
+    "patterns": [
+      "\\bqmedia(?:\\.by)?\\b",
+      "кьюмедиа"
+    ],
+    "domains": [
+      "qmedia.by"
+    ]
+  },
+  {
+    "name": "Grizzly Digital",
+    "patterns": [
+      "\\bgrizzly(?:\\s+digital(?:\\s+company)?)?\\b",
+      "гризли(?:\\s+диджитал)?"
+    ],
+    "domains": [
+      "grizzly.by"
+    ]
+  },
+  {
+    "name": "Webcom Group",
+    "patterns": [
+      "\\bwebcom(?:\\s+group|\\s+media)?\\b",
+      "вебком(?:\\s+групп)?"
+    ],
+    "domains": [
+      "promo-webcom.by",
+      "promowebcom.by",
+      "webcom-group.by",
+      "webcom-belarus.by",
+      "webcom.by",
+      "webcom.group",
+      "webcom-group.com"
+    ]
+  },
+  {
+    "name": "Wunder Digital",
+    "patterns": [
+      "\\bwunder[\\s\\-]+digital\\b",
+      "вундер\\s+диджитал"
+    ],
+    "domains": [
+      "wunder-digital.by",
+      "wunder.by"
+    ]
+  },
+  {
+    "name": "Webmart Group",
+    "patterns": [
+      "\\bwebmart(?:\\s+group)?\\b",
+      "вебмарт(?:\\s+групп)?"
+    ],
+    "domains": [
+      "webmart.by"
+    ]
+  },
+  {
+    "name": "Seologic",
+    "patterns": [
+      "\\bseologic(?:\\.by)?\\b",
+      "сеолоджик"
+    ],
+    "domains": [
+      "seologic.by"
+    ]
+  },
+  {
+    "name": "Clickmedia",
+    "patterns": [
+      "\\bclickmedia\\b",
+      "клик\\s*медиа"
+    ],
+    "domains": [
+      "clickmedia.by"
+    ]
+  },
+  {
+    "name": "AMDG",
+    "patterns": [
+      "\\bamdg\\b",
+      "\\bartox\\s+media(?:\\s+digital\\s+group)?\\b",
+      "артокс\\s+медиа"
+    ],
+    "domains": [
+      "amdg.by",
+      "artox-media.by"
+    ]
+  },
+  {
+    "name": "Cropas",
+    "patterns": [
+      "\\bcropas(?:\\.by)?\\b",
+      "кропас"
+    ],
+    "domains": [
+      "cropas.by"
+    ]
+  },
+  {
+    "name": "iMedia Solutions",
+    "patterns": [
+      "\\bimedia(?:\\s+solutions)?\\b",
+      "аймедиа(?:\\s+солюшнс)?"
+    ],
+    "domains": [
+      "imedia.by"
+    ]
+  },
+  {
+    "name": "REDLINE",
+    "patterns": [
+      "\\bredline(?:\\.by)?\\b",
+      "редлайн"
+    ],
+    "domains": [
+      "redline.by"
+    ]
+  },
+  {
+    "name": "itPanda",
+    "patterns": [
+      "\\bitpanda(?:\\.by)?\\b",
+      "айтипанда"
+    ],
+    "domains": [
+      "itpanda.by"
+    ]
+  },
+  {
+    "name": "Scroll Media",
+    "patterns": [
+      "\\bscroll\\s*media\\b",
+      "\\bscroll\\.by\\b",
+      "скролл\\s+медиа"
+    ],
+    "domains": [
+      "scroll.by"
+    ]
+  },
+  {
+    "name": "Барсуков Медиа",
+    "patterns": [
+      "барсуков\\s+медиа",
+      "\\bbarsukov(?:\\.by|\\s+media)?\\b"
+    ],
+    "domains": [
+      "barsukov.by"
+    ]
+  },
+  {
+    "name": "CWEB",
+    "patterns": [
+      "\\bcweb(?:\\.by)?\\b",
+      "кристаллвеб"
+    ],
+    "domains": [
+      "cweb.by"
+    ]
+  },
+  {
+    "name": "Slam",
+    "patterns": [
+      "\\bslam(?:\\.by)?\\b",
+      "слэмсофт"
+    ],
+    "domains": [
+      "slam.by"
+    ]
+  },
+  {
+    "name": "SILVERWEB",
+    "patterns": [
+      "\\bsilverweb(?:\\.by)?\\b",
+      "сильвервеб"
+    ],
+    "domains": [
+      "silverweb.by"
+    ]
+  },
+  {
+    "name": "ZmitroC",
+    "patterns": [
+      "\\bzmitroc(?:\\.by)?\\b",
+      "змитрок"
+    ],
+    "domains": [
+      "zmitroc.by"
+    ]
+  },
+  {
+    "name": "Студия Борового",
+    "patterns": [
+      "студи[яиюей]\\s+борового",
+      "\\bdb\\.by\\b",
+      "\\bborovoy\\.by\\b"
+    ],
+    "domains": [
+      "db.by",
+      "borovoy.by"
+    ]
+  },
+  {
+    "name": "Новый Сайт",
+    "patterns": [
+      "\\bnewsite\\.by\\b",
+      "студи[яи]\\s+новый\\s+сайт",
+      "«новый\\s+сайт»",
+      "\\bnew\\s+it\\s*/\\s*новый\\s+сайт\\b"
+    ],
+    "domains": [
+      "newsite.by"
+    ]
+  },
+  {
+    "name": "Media Line",
+    "patterns": [
+      "\\bmedia\\s*line\\b",
+      "медиа\\s+лайн"
+    ],
+    "domains": [
+      "medialine.by",
+      "media-line.by"
+    ]
+  },
+  {
+    "name": "R9 Digital",
+    "patterns": [
+      "\\br9\\.by\\b",
+      "\\br9da\\b",
+      "агентство\\s+r9\\b"
+    ],
+    "domains": [
+      "r9.by"
+    ]
+  },
+  {
+    "name": "RDN.BY",
+    "patterns": [
+      "\\brdn\\.by\\b",
+      "\\brdn\\s+group\\b"
+    ],
+    "domains": [
+      "rdn.by"
+    ]
+  },
+  {
+    "name": "Allwrite",
+    "patterns": [
+      "\\ballwrite(?:\\.by)?\\b",
+      "олврайт"
+    ],
+    "domains": [
+      "allwrite.by"
+    ]
+  },
+  {
+    "name": "IPROD GROUP",
+    "patterns": [
+      "\\biprod(?:\\s+group|-group\\.by)?\\b"
+    ],
+    "domains": [
+      "iprod-group.by"
+    ]
+  },
+  {
+    "name": "Appex.Media",
+    "patterns": [
+      "\\bappex(?:\\.media|\\.by)?\\b",
+      "аппекс\\s+медиа"
+    ],
+    "domains": [
+      "appex.by"
+    ]
+  },
+  {
+    "name": "Нейросайты",
+    "patterns": [
+      "\\bneurosites(?:\\.by)?\\b",
+      "нейросайты"
+    ],
+    "domains": [
+      "neurosites.by"
+    ]
+  },
+  {
+    "name": "Ariol",
+    "patterns": [
+      "\\bariol(?:\\.by)?\\b",
+      "ариол"
+    ],
+    "domains": [
+      "ariol.by"
+    ]
+  },
+  {
+    "name": "Whale Studio",
+    "patterns": [
+      "\\bwhale\\s+studio\\b",
+      "\\bwhale\\.by\\b"
+    ],
+    "domains": [
+      "whale.by"
+    ]
+  },
+  {
+    "name": "LikeIT",
+    "patterns": [
+      "\\blikeit(?:\\.pro|\\.by)?\\b"
+    ],
+    "domains": [
+      "likeit.pro",
+      "likeit.by"
+    ]
+  },
+  {
+    "name": "Satix",
+    "patterns": [
+      "\\bsatix(?:\\.by)?\\b"
+    ],
+    "domains": [
+      "satix.by"
+    ]
+  },
+  {
+    "name": "Dessites",
+    "patterns": [
+      "\\bdessites(?:by|\\.by)?\\b",
+      "дессайтс"
+    ],
+    "domains": [
+      "dessites.by"
+    ]
+  },
+  {
+    "name": "MAKiT",
+    "patterns": [
+      "\\bmakit(?:\\.by)?\\b",
+      "макит"
+    ],
+    "domains": [
+      "makit.by"
+    ]
+  },
+  {
+    "name": "FiDo",
+    "patterns": [
+      "\\bfido(?:\\.by)?\\b"
+    ],
+    "domains": [
+      "fido.by"
+    ]
+  },
+  {
+    "name": "MAXI.BY media",
+    "patterns": [
+      "\\bmaxi\\.by\\s+media\\b",
+      "\\bmedia-maxi\\.by\\b",
+      "макси\\s+бай\\s+медиа"
+    ],
+    "domains": [
+      "media-maxi.by"
+    ]
+  },
+  {
+    "name": "ТопСайт",
+    "patterns": [
+      "\\btopsite(?:\\.by)?\\b",
+      "топсайт"
+    ],
+    "domains": [
+      "topsite.by"
+    ]
+  },
+  {
+    "name": "ВТОП3",
+    "patterns": [
+      "\\bvtop3(?:\\.by)?\\b",
+      "втоп3"
+    ],
+    "domains": [
+      "vtop3.by"
+    ]
+  },
+  {
+    "name": "ВебСфера",
+    "patterns": [
+      "\\bwebsfera(?:\\.by)?\\b",
+      "вебсфера"
+    ],
+    "domains": [
+      "websfera.by"
+    ]
+  },
+  {
+    "name": "Web-Agent",
+    "patterns": [
+      "\\bweb-?agent(?:\\.by)?\\b",
+      "веб-?агент"
+    ],
+    "domains": [
+      "web-agent.by"
+    ]
+  },
+  {
+    "name": "Siteria",
+    "patterns": [
+      "\\bsiteria(?:\\.by)?\\b"
+    ],
+    "domains": [
+      "siteria.by"
+    ]
+  },
+  {
+    "name": "Spat.by",
+    "patterns": [
+      "\\bspat\\.by\\b"
+    ],
+    "domains": [
+      "spat.by"
+    ]
+  },
+  {
+    "name": "Senjor",
+    "patterns": [
+      "\\bsenjor(?:\\.by)?\\b"
+    ],
+    "domains": [
+      "senjor.by"
+    ]
+  },
+  {
+    "name": "GAUDI",
+    "patterns": [
+      "\\bgaudi(?:\\s+digital(?:\\s+agency)?|\\.agency|\\.by)?\\b"
+    ],
+    "domains": [
+      "gaudi.agency",
+      "gaudi.by"
+    ]
+  },
+  {
+    "name": "АртисМедиа",
+    "patterns": [
+      "\\bartismedia(?:\\.by)?\\b",
+      "артисмедиа"
+    ],
+    "domains": [
+      "artismedia.by"
+    ]
+  },
+  {
+    "name": "Оригами",
+    "patterns": [
+      "\\borigami\\.by\\b",
+      "студи[яи]\\s+оригами",
+      "\\bоригами\\b"
+    ],
+    "domains": [
+      "origami.by"
+    ]
+  },
+  {
+    "name": "Astronim",
+    "patterns": [
+      "\\bastronim(?:\\.by|\\.com|\\*)?\\b",
+      "астроним"
+    ],
+    "domains": [
+      "astronim.by",
+      "astronim.com"
+    ]
+  },
+  {
+    "name": "PRAS",
+    "patterns": [
+      "\\bpras(?:\\.by)?\\b",
+      "компани[яи]\\s+прас"
+    ],
+    "domains": [
+      "pras.by"
+    ]
+  },
+  {
+    "name": "Фабрика брендов",
+    "patterns": [
+      "фабрика\\s+брендов",
+      "\\bfabrikabrendov\\.by\\b"
+    ],
+    "domains": [
+      "fabrikabrendov.by",
+      "rgbgroup.by"
+    ]
+  },
+  {
+    "name": "MegaGroup Беларусь",
+    "patterns": [
+      "\\bmegagroup(?:\\.by)?\\b",
+      "мегасайтгрупп"
+    ],
+    "domains": [
+      "megagroup.by"
+    ]
+  },
+  {
+    "name": "Аксора Диджитал",
+    "patterns": [
+      "\\baxora\\.by\\b",
+      "аксора\\ диджитал"
+    ],
+    "domains": [
+      "axora.by"
+    ]
+  },
+  {
+    "name": "Апис Хаус",
+    "patterns": [
+      "\\bapislab\\.by\\b",
+      "апис\\ хаус"
+    ],
+    "domains": [
+      "apislab.by"
+    ]
+  },
+  {
+    "name": "Севентоп",
+    "patterns": [
+      "\\bseventop\\.by\\b",
+      "(?<![0-9a-zа-яё])севентоп(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "seventop.by"
+    ]
+  },
+  {
+    "name": "ОнТоп",
+    "patterns": [
+      "\\bontop\\.by\\b",
+      "(?<![0-9a-zа-яё])онтоп(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "ontop.by"
+    ]
+  },
+  {
+    "name": "ПромоСила",
+    "patterns": [
+      "\\bpromosila\\.by\\b",
+      "(?<![0-9a-zа-яё])промосила(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "promosila.by"
+    ]
+  },
+  {
+    "name": "ИИ Пилот",
+    "patterns": [
+      "\\bai\\-pilot\\.by\\b",
+      "ии\\ пилот"
+    ],
+    "domains": [
+      "ai-pilot.by"
+    ]
+  },
+  {
+    "name": "Мартин Лаб",
+    "patterns": [
+      "\\bmmedia\\.by\\b",
+      "мартин\\ лаб"
+    ],
+    "domains": [
+      "mmedia.by"
+    ]
+  },
+  {
+    "name": "АйВердж Технологии",
+    "patterns": [
+      "\\baiverge\\.io\\b",
+      "айвердж\\ технологии"
+    ],
+    "domains": [
+      "aiverge.io"
+    ]
+  },
+  {
+    "name": "АймВэб",
+    "patterns": [
+      "\\bimweb\\.by\\b",
+      "(?<![0-9a-zа-яё])аймвэб(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "imweb.by"
+    ]
+  },
+  {
+    "name": "АКРА МЕДИА",
+    "patterns": [
+      "\\bakramedia\\.by\\b",
+      "акра\\ медиа"
+    ],
+    "domains": [
+      "akramedia.by"
+    ]
+  },
+  {
+    "name": "ФокусПро",
+    "patterns": [
+      "\\blider\\.by\\b",
+      "(?<![0-9a-zа-яё])фокуспро(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "lider.by"
+    ]
+  },
+  {
+    "name": "ГРУПП АВТОЮНИОН БЕЛА",
+    "patterns": [
+      "\\bgroupauto\\.by\\b",
+      "групп\\ автоюнион\\ бела"
+    ],
+    "domains": [
+      "groupauto.by"
+    ]
+  },
+  {
+    "name": "Агентство стратегического и экономического развития",
+    "patterns": [
+      "\\baser\\.by\\b",
+      "агентство\\ стратегического\\ и\\ экономического\\ развития"
+    ],
+    "domains": [
+      "aser.by"
+    ]
+  },
+  {
+    "name": "Персональные Системы",
+    "patterns": [
+      "\\bpersonalsystems\\.by\\b",
+      "персональные\\ системы"
+    ],
+    "domains": [
+      "personalsystems.by"
+    ]
+  },
+  {
+    "name": "Губанова и Партнеры",
+    "patterns": [
+      "\\bgubanova\\.by\\b",
+      "губанова\\ и\\ партнеры"
+    ],
+    "domains": [
+      "gubanova.by"
+    ]
+  },
+  {
+    "name": "Системная Аналитика",
+    "patterns": [
+      "\\bsysan\\.by\\b",
+      "системная\\ аналитика"
+    ],
+    "domains": [
+      "sysan.by"
+    ]
+  },
+  {
+    "name": "АпМаркетинг",
+    "patterns": [
+      "\\bagu\\-baby\\.by\\b",
+      "(?<![0-9a-zа-яё])апмаркетинг(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "agu-baby.by"
+    ]
+  },
+  {
+    "name": "Райзап",
+    "patterns": [
+      "\\briseup\\.by\\b",
+      "(?<![0-9a-zа-яё])райзап(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "riseup.by"
+    ]
+  },
+  {
+    "name": "МАСМИ",
+    "patterns": [
+      "\\bmasmi\\.by\\b",
+      "(?<![0-9a-zа-яё])масми(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "masmi.by"
+    ]
+  },
+  {
+    "name": "Паблик Креатив",
+    "patterns": [
+      "\\bpgr\\.by\\b",
+      "паблик\\ креатив"
+    ],
+    "domains": [
+      "pgr.by"
+    ]
+  },
+  {
+    "name": "Сеомастер",
+    "patterns": [
+      "\\bsite\\-support\\.by\\b",
+      "(?<![0-9a-zа-яё])сеомастер(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "site-support.by"
+    ]
+  },
+  {
+    "name": "Рэди Гоу",
+    "patterns": [
+      "\\brg\\.by\\b",
+      "рэди\\ гоу"
+    ],
+    "domains": [
+      "rg.by"
+    ]
+  },
+  {
+    "name": "Вебком Медиа Диджитал",
+    "patterns": [
+      "\\bwebcom\\-media\\.by\\b",
+      "вебком\\ медиа\\ диджитал"
+    ],
+    "domains": [
+      "webcom-media.by"
+    ]
+  },
+  {
+    "name": "Берсерк Групп",
+    "patterns": [
+      "\\bberserk\\-group\\.by\\b",
+      "берсерк\\ групп"
+    ],
+    "domains": [
+      "berserk-group.by"
+    ]
+  },
+  {
+    "name": "Кузнецов Антон Владимирович",
+    "patterns": [
+      "\\bonix\\.by\\b",
+      "кузнецов\\ антон\\ владимирович"
+    ],
+    "domains": [
+      "onix.by"
+    ]
+  },
+  {
+    "name": "Медицинский маркетинг",
+    "patterns": [
+      "\\bmedicalmarketing\\.by\\b",
+      "медицинский\\ маркетинг"
+    ],
+    "domains": [
+      "medicalmarketing.by"
+    ]
+  },
+  {
+    "name": "МКГ адженси",
+    "patterns": [
+      "\\bmkg\\.by\\b",
+      "мкг\\ адженси"
+    ],
+    "domains": [
+      "mkg.by"
+    ]
+  },
+  {
+    "name": "Наш Белый Дом",
+    "patterns": [
+      "\\bnbd\\.by\\b",
+      "наш\\ белый\\ дом"
+    ],
+    "domains": [
+      "nbd.by"
+    ]
+  },
+  {
+    "name": "Е-Ком Решения",
+    "patterns": [
+      "\\becoms\\.by\\b",
+      "е\\-ком\\ решения"
+    ],
+    "domains": [
+      "ecoms.by"
+    ]
+  },
+  {
+    "name": "Белинфонд",
+    "patterns": [
+      "\\bbelinfund\\.by\\b",
+      "(?<![0-9a-zа-яё])белинфонд(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "belinfund.by"
+    ]
+  },
+  {
+    "name": "Дженерал Софт",
+    "patterns": [
+      "\\bgeneral\\-soft\\.by\\b",
+      "дженерал\\ софт"
+    ],
+    "domains": [
+      "general-soft.by"
+    ]
+  },
+  {
+    "name": "Гениальный штаб",
+    "patterns": [
+      "\\bgenshtab\\.by\\b",
+      "гениальный\\ штаб"
+    ],
+    "domains": [
+      "genshtab.by"
+    ]
+  },
+  {
+    "name": "Начало времён",
+    "patterns": [
+      "\\bbegintimes\\.by\\b",
+      "начало\\ времён"
+    ],
+    "domains": [
+      "begintimes.by"
+    ]
+  },
+  {
+    "name": "ВэбТоп",
+    "patterns": [
+      "\\bwebtop\\.by\\b",
+      "(?<![0-9a-zа-яё])вэбтоп(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "webtop.by"
+    ]
+  },
+  {
+    "name": "АдверДата",
+    "patterns": [
+      "\\badverdata\\.by\\b",
+      "(?<![0-9a-zа-яё])адвердата(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "adverdata.by"
+    ]
+  },
+  {
+    "name": "Сайтодром Центр",
+    "patterns": [
+      "\\bsaitodrom\\.by\\b",
+      "сайтодром\\ центр"
+    ],
+    "domains": [
+      "saitodrom.by"
+    ]
+  },
+  {
+    "name": "ВебСтудия 16кб",
+    "patterns": [
+      "\\b16kb\\.by\\b",
+      "вебстудия\\ 16кб"
+    ],
+    "domains": [
+      "16kb.by"
+    ]
+  },
+  {
+    "name": "БелИнтелФорс",
+    "patterns": [
+      "\\bbif\\.by\\b",
+      "(?<![0-9a-zа-яё])белинтелфорс(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "bif.by"
+    ]
+  },
+  {
+    "name": "Ап-Блэк",
+    "patterns": [
+      "\\bmedialime\\.by\\b",
+      "(?<![0-9a-zа-яё])ап\\-блэк(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "medialime.by"
+    ]
+  },
+  {
+    "name": "АскерВЕБ",
+    "patterns": [
+      "\\baskerweb\\.by\\b",
+      "(?<![0-9a-zа-яё])аскервеб(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "askerweb.by"
+    ]
+  },
+  {
+    "name": "АйКенВеб",
+    "patterns": [
+      "\\bwebcompany\\.by\\b",
+      "(?<![0-9a-zа-яё])айкенвеб(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "webcompany.by"
+    ]
+  },
+  {
+    "name": "Рекомерс",
+    "patterns": [
+      "\\brecommerce\\.by\\b",
+      "(?<![0-9a-zа-яё])рекомерс(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "recommerce.by"
+    ]
+  },
+  {
+    "name": "Чили Медиа",
+    "patterns": [
+      "\\bchillimedia\\.by\\b",
+      "чили\\ медиа"
+    ],
+    "domains": [
+      "chillimedia.by"
+    ]
+  },
+  {
+    "name": "ПроВеб",
+    "patterns": [
+      "\\bproweb\\.by\\b",
+      "(?<![0-9a-zа-яё])провеб(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "proweb.by"
+    ]
+  },
+  {
+    "name": "АльтерВЕБ",
+    "patterns": [
+      "\\balterweb\\.by\\b",
+      "(?<![0-9a-zа-яё])альтервеб(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "alterweb.by"
+    ]
+  },
+  {
+    "name": "ИРЕНИР",
+    "patterns": [
+      "\\bric\\.by\\b",
+      "(?<![0-9a-zа-яё])иренир(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "ric.by"
+    ]
+  },
+  {
+    "name": "М-студио",
+    "patterns": [
+      "\\bmega\\.by\\b",
+      "(?<![0-9a-zа-яё])м\\-студио(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "mega.by"
+    ]
+  },
+  {
+    "name": "2 МЕДВЕДЯ М",
+    "patterns": [
+      "\\b2bears\\.by\\b",
+      "2\\ медведя\\ м"
+    ],
+    "domains": [
+      "2bears.by"
+    ]
+  },
+  {
+    "name": "Фогель-групп",
+    "patterns": [
+      "\\bsmartseo\\.by\\b",
+      "(?<![0-9a-zа-яё])фогель\\-групп(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "smartseo.by"
+    ]
+  },
+  {
+    "name": "Бренд промоушен",
+    "patterns": [
+      "\\bbrandpromo\\.by\\b",
+      "бренд\\ промоушен"
+    ],
+    "domains": [
+      "brandpromo.by"
+    ]
+  },
+  {
+    "name": "Креативное агентство Муравьёва",
+    "patterns": [
+      "\\bmuraviev\\.by\\b",
+      "креативное\\ агентство\\ муравьёва"
+    ],
+    "domains": [
+      "muraviev.by"
+    ]
+  },
+  {
+    "name": "Агентство емэйл-маркетинга Хэндбокс",
+    "patterns": [
+      "\\bhandbox\\.by\\b",
+      "агентство\\ емэйл\\-маркетинга\\ хэндбокс"
+    ],
+    "domains": [
+      "handbox.by"
+    ]
+  },
+  {
+    "name": "ИЗДАТЕЛЬСКИЙ ДОМ „ЭКСПРЕСС-КОНТАКТ“",
+    "patterns": [
+      "\\bgastronom\\.by\\b",
+      "издательский\\ дом\\ „экспресс\\-контакт“"
+    ],
+    "domains": [
+      "gastronom.by"
+    ]
+  },
+  {
+    "name": "Вайз Технолоджиз",
+    "patterns": [
+      "\\bmerchi\\.by\\b",
+      "вайз\\ технолоджиз"
+    ],
+    "domains": [
+      "merchi.by"
+    ]
+  },
+  {
+    "name": "Тренд-Инвест",
+    "patterns": [
+      "\\bt\\-i\\.by\\b",
+      "(?<![0-9a-zа-яё])тренд\\-инвест(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "t-i.by"
+    ]
+  },
+  {
+    "name": "АбесТрейд",
+    "patterns": [
+      "\\babeslab\\.by\\b",
+      "(?<![0-9a-zа-яё])абестрейд(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "abeslab.by"
+    ]
+  },
+  {
+    "name": "ФоксСтайл групп",
+    "patterns": [
+      "\\bfoxstyle\\.by\\b",
+      "фоксстайл\\ групп"
+    ],
+    "domains": [
+      "foxstyle.by"
+    ]
+  },
+  {
+    "name": "Смарт КИП",
+    "patterns": [
+      "\\bidiag\\.by\\b",
+      "смарт\\ кип"
+    ],
+    "domains": [
+      "idiag.by"
+    ]
+  },
+  {
+    "name": "ЭРМИТА",
+    "patterns": [
+      "\\bermita\\.by\\b",
+      "(?<![0-9a-zа-яё])эрмита(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "ermita.by"
+    ]
+  },
+  {
+    "name": "Промнитех",
+    "patterns": [
+      "\\bpromnitech\\.by\\b",
+      "(?<![0-9a-zа-яё])промнитех(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "promnitech.by"
+    ]
+  },
+  {
+    "name": "Центр рекламы „Дизар“",
+    "patterns": [
+      "\\bdizar\\.by\\b",
+      "центр\\ рекламы\\ „дизар“"
+    ],
+    "domains": [
+      "dizar.by"
+    ]
+  },
+  {
+    "name": "Страж Медведицы",
+    "patterns": [
+      "\\bpk\\-gazeta\\.by\\b",
+      "страж\\ медведицы"
+    ],
+    "domains": [
+      "pk-gazeta.by"
+    ]
+  },
+  {
+    "name": "ФармАссистенс",
+    "patterns": [
+      "\\bpharmassistance\\.by\\b",
+      "(?<![0-9a-zа-яё])фармассистенс(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "pharmassistance.by"
+    ]
+  },
+  {
+    "name": "Байер ВР",
+    "patterns": [
+      "\\bch\\.bayer\\.by\\b",
+      "байер\\ вр"
+    ],
+    "domains": [
+      "ch.bayer.by"
+    ]
+  },
+  {
+    "name": "Миелофон",
+    "patterns": [
+      "\\bmyelophone\\.com\\b",
+      "(?<![0-9a-zа-яё])миелофон(?![0-9a-zа-яё])"
+    ],
+    "domains": [
+      "myelophone.com"
+    ]
+  },
+  {
+    "name": "Лиды и Продажи",
+    "patterns": [
+      "\\blns\\.by\\b",
+      "лиды\\ и\\ продажи"
+    ],
+    "domains": [
+      "lns.by"
+    ]
+  },
+  {
+    "name": "Эдванс медиа",
+    "patterns": [
+      "\\badv\\-media\\.by\\b",
+      "эдванс\\ медиа"
+    ],
+    "domains": [
+      "adv-media.by"
+    ]
+  },
+  {
+    "name": "a² digital agency",
+    "patterns": [
+      "\\ba2digitalagency\\.com\\b",
+      "a²\\ digital\\ agency"
+    ],
+    "domains": [
+      "a2digitalagency.com"
+    ]
+  }
+]
